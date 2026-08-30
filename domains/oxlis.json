@@ -1,0 +1,11 @@
+{
+  "description": "Oxlis - Privacy and Data Removal Platform",
+  "repository": "https://github.com/oxlisvoid/register",
+  "owner": {
+    "email": "oxlisvoid@gmail.com",
+    "github": "oxlisvoid"
+  },
+  "record": {
+    "CNAME": "oxlisvoid.github.io"
+  }
+}
